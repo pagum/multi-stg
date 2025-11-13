@@ -19,8 +19,7 @@ applications:
     # side is in the form `<service name>:<endpoint name>`.
     # More information: https://docs.upsun.com/create-apps/app-reference/single-runtime-image.html#relationships
     relationships:
-      mysql:
-      oracle-mysql:
+      mysql: 
       
 
     # Mounts define directories that are writable after the build is complete.
