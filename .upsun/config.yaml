@@ -4,7 +4,13 @@ applications:
     # Application source code directory
     source:
       root: "/"
-
+      operations: 
+        update-file:
+          command: |
+            set -e
+            curl -O https://example.com/myfile.txt
+            git add myfile.txt
+            git commit -m "Update remote file"            
     # The runtime the application uses.
     # Complete list of available runtimes: https://docs.upsun.com/create-apps/app-reference/single-runtime-image.html#types
     type: "dotnet:6.0"
